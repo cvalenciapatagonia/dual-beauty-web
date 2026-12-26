@@ -1,0 +1,2 @@
+(() => {const n=document.querySelector(".site-header"),e=document.querySelector(".menu"),t=()=>n.classList.toggle("is-scrolled",scrollY>80);addEventListener("scroll",t,{passive:!0});t();document.querySelector(".menu-open").addEventListener("click",()=>e.showModal());e.querySelector(".menu-close").addEventListener("click",()=>e.close());e.querySelectorAll("nav a").forEach(c=>c.addEventListener("click",()=>e.close()));matchMedia("(min-width: 900px)").addEventListener("change",c=>{c.matches&&e.close()});
+})();

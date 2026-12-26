@@ -1,0 +1,3 @@
+.not-found { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; min-height: calc(100svh - var(--head) - 200px); justify-content: center; padding-block: clamp(4rem, 8vw, 7rem); }
+  .error-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
+  .not-found > p:not(.label) { margin: 0; max-width: 34rem; color: var(--ink-2); }
