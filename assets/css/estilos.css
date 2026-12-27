@@ -373,6 +373,7 @@ picture { display: contents; }
 .steps b { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--accent); font-family: var(--font-display); font-weight: var(--display-wght); font-size: 1.125rem; line-height: 1; color: var(--accent); }
 .closing .btn { min-height: 64px; padding-inline: 36px; font-size: 1rem; }
 .closing-meta { margin: 0; font-size: 0.9375rem; color: var(--ink-2); }
+.closing-meta a { display: inline-block; padding-block: 4px; color: var(--accent); overflow-wrap: anywhere; }
 .closing-art { grid-column: 8 / span 5; position: relative; isolation: isolate; }
 .closing-art::before { content: ''; position: absolute; z-index: -1; right: -6%; bottom: -6%; width: 62%; aspect-ratio: 1; border-radius: 50%; border: 1.5px solid var(--accent-deco); }
 /* El logo en el arco del cierre (reemplaza la foto del letrero): centrado sobre fondo crema */
