@@ -1,5 +1,11 @@
 .legal { max-width: 46rem; padding-block: clamp(3rem, 7vw, 6rem); }
-  .legal h1 { margin: 16px 0 40px; }
-  .legal h2 { margin: 40px 0 8px; font-size: 1.25rem; font-weight: 600; }
-  .legal p { margin: 0; color: var(--ink-2); }
-  .legal p a { color: var(--accent); }
+  .legal h1 { margin: 16px 0 28px; }
+  .legal h2 { margin: 44px 0 10px; font-size: 1.25rem; font-weight: 600; }
+  .legal p:not(.label), .legal li { color: var(--ink-2); }
+  .legal p:not(.label) { margin: 0; }
+  .legal p + p:not(.label), .legal ul + p:not(.label) { margin-top: 14px; }
+  .legal .version { font-size: 1rem; }
+  .legal ul { display: grid; gap: 10px; margin: 14px 0 0; padding-left: 1.2em; list-style: disc; }
+  .legal li::marker { color: var(--accent-deco); }
+  .legal strong { color: var(--ink); font-weight: 600; }
+  .legal p a, .legal li a { color: var(--accent); }

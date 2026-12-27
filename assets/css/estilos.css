@@ -442,6 +442,8 @@ picture { display: contents; }
   .hero h1 { font-size: min(16vw, 6rem); }
   .hero .lead { margin-top: 16px; font-size: 1.0625rem; }
   .hero-cta { width: 100%; }
+  .hero--centro { padding-bottom: calc(var(--r-sheet) + 28px + 5svh); }
+  .hero--centro .lead { margin-top: 22px; }
   .hero--centro .hero-media { height: 66svh; }
   .hero--centro .capa { width: max(100vw, 117.3svh); }
   .hero--centro .rostro { left: -6%; }
